@@ -1,0 +1,15 @@
+{
+  "name": "tequity-two-way-sync-round1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Round 1 reference implementation: durable two-way customer/contact sync demo",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/src/demo.js",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": { "typescript": "^5.8.0" },
+  "engines": { "node": ">=20" }
+}
